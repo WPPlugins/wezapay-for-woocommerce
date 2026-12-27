@@ -1,0 +1,185 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WezaPay for WooCommerce 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wezapay.wezafiles.com\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: wezapay-for-woocommerce\n"
+
+msgid "WezaPay for WooCommerce requires WooCommerce (version 7.0 or later) to be installed and active."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Mobile Money payments through WezaPay: M-Pesa, Orange Money, Airtel Money, MTN MoMo, Moov Money. The customer is redirected to the secure WezaPay payment page."
+msgstr ""
+
+msgid "Enable / disable"
+msgstr ""
+
+msgid "Enable WezaPay Mobile Money payments"
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Payment method name shown to the customer at checkout."
+msgstr ""
+
+msgid "Text shown below the payment method."
+msgstr ""
+
+msgid "Pay with M-Pesa, Orange Money, Airtel Money, MTN MoMo or Moov Money."
+msgstr ""
+
+msgid "WezaPay account"
+msgstr ""
+
+msgid "You will find these details in your WezaPay dashboard, on the \"Widgets\" page."
+msgstr ""
+
+msgid "Merchant ID"
+msgstr ""
+
+msgid "The slug of your WezaPay Pro Page, for example \"boutique-ruth\"."
+msgstr ""
+
+msgid "Live key"
+msgstr ""
+
+msgid "Starts with \"whsec_\". Used for real payments. Never share it."
+msgstr ""
+
+msgid "Test key"
+msgstr ""
+
+msgid "Starts with \"whsec_test_\". Used for simulated payments in test mode."
+msgstr ""
+
+msgid "Test mode"
+msgstr ""
+
+msgid "Enable test mode (simulated payments, no money is charged)"
+msgstr ""
+
+msgid "In test mode, orders are signed with the test key. Turn it off before accepting real payments."
+msgstr ""
+
+msgid "Logging"
+msgstr ""
+
+msgid "Log events in the WooCommerce logs (source \"wezapay\")"
+msgstr ""
+
+msgid "Useful for troubleshooting. Secret keys are never logged. Logs: WooCommerce › Status › Logs."
+msgstr ""
+
+msgid "Callback URL"
+msgstr ""
+
+#, php-format
+msgid "Copy this URL into your WezaPay dashboard (\"Widgets\" page, \"Adresse de callback\" field):<br><code style=\"user-select:all\">%s</code><br>WezaPay sends a signed payment notification to this URL: it is what finally confirms the payment and moves the order to \"Processing\". The URL must use https."
+msgstr ""
+
+msgid "The live key should start with \"whsec_\" (not \"whsec_test_\"). Please check it."
+msgstr ""
+
+msgid "The test key should start with \"whsec_test_\". Please check it."
+msgstr ""
+
+msgid "(TEST MODE: simulated payment, no money will be charged.)"
+msgstr ""
+
+msgid "Order not found. Please try again."
+msgstr ""
+
+#, php-format
+msgid "WezaPay Mobile Money does not accept the %1$s currency. Accepted currencies: %2$s. Please choose another payment method."
+msgstr ""
+
+msgid "Mobile Money payment is temporarily unavailable. Please choose another payment method."
+msgstr ""
+
+msgid "The order amount is invalid."
+msgstr ""
+
+#, php-format
+msgid "WezaPay: the payment could not be created (%s)."
+msgstr ""
+
+msgid "Unexpected response from WezaPay. Please try again."
+msgstr ""
+
+#, php-format
+msgid "WezaPay: customer redirected to the payment page (checkout %1$s, reference %2$s)."
+msgstr ""
+
+msgid "[TEST MODE]"
+msgstr ""
+
+msgid "The payment could not be prepared."
+msgstr ""
+
+#, php-format
+msgid "Order #%1$s – %2$s"
+msgstr ""
+
+#, php-format
+msgid "The Mobile Money payment could not be started: %s"
+msgstr ""
+
+msgid "WezaPay: TEST payment notification received while test mode is off. Order NOT confirmed."
+msgstr ""
+
+#, php-format
+msgid "WezaPay: payment received (%1$s %2$s) but the amount or currency does not match the order. Manual check required."
+msgstr ""
+
+msgid "signed callback"
+msgstr ""
+
+msgid "WezaPay: payment confirmed by the API but the amount or currency does not match the order. Manual check required."
+msgstr ""
+
+msgid "verification API"
+msgstr ""
+
+#, php-format
+msgid "WezaPay Mobile Money payment confirmed (reference %1$s, via %2$s)."
+msgstr ""
+
+#, php-format
+msgid "Payer: %s."
+msgstr ""
+
+msgid "TEST payment (simulated): no money was collected."
+msgstr ""
+
+msgid "WezaPay cannot be reached right now. Please try again in a moment."
+msgstr ""
+
+msgid "Invalid WezaPay merchant ID or key."
+msgstr ""
+
+msgid "WezaPay checkout not found."
+msgstr ""
+
+msgid "WezaPay rejected the checkout (invalid data)."
+msgstr ""
+
+msgid "Too many payment attempts in a short time. Please try again in a minute."
+msgstr ""
+
+msgid "WezaPay is temporarily unavailable. Please try again in a moment."
+msgstr ""
+
+msgid "WezaPay (Mobile Money)"
+msgstr ""
+
+msgid "Mobile Money (WezaPay)"
+msgstr ""
+
+msgid "Description"
+msgstr ""
